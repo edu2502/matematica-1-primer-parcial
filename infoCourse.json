@@ -1,0 +1,13 @@
+{
+  "uuid": "08cf424b-94df-499e-b342-16b8ae6cdf1b",
+  "name": "MATEMATICA1",
+  "title": "Matemática I - Importado desde Moodle",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "topics": [
+    {
+      "name": "imported",
+      "color": "blue1",
+      "description": "Preguntas importadas desde Moodle"
+    }
+  ]
+}

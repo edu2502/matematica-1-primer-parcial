@@ -1,0 +1,60 @@
+{
+  "uuid": "0bf5f7fc-3163-43ac-bade-e2d193f86ad9",
+  "type": "Exam",
+  "title": "Examen - Preguntas Importadas de Moodle",
+  "set": "Exam",
+  "number": "1",
+  "allowAccess": [
+    {
+      "startDate": "2025-09-20T00:00:00",
+      "endDate": "2026-09-20T23:59:59"
+    }
+  ],
+  "zones": [
+    {
+      "title": "Preguntas del Examen",
+      "questions": [
+        {
+          "id": "001",
+          "points": 1
+        },
+        {
+          "id": "002",
+          "points": 1
+        },
+        {
+          "id": "003",
+          "points": 1
+        },
+        {
+          "id": "004",
+          "points": 1
+        },
+        {
+          "id": "005",
+          "points": 1
+        },
+        {
+          "id": "006",
+          "points": 1
+        },
+        {
+          "id": "007",
+          "points": 1
+        },
+        {
+          "id": "008",
+          "points": 1
+        },
+        {
+          "id": "009",
+          "points": 1
+        },
+        {
+          "id": "010",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}
